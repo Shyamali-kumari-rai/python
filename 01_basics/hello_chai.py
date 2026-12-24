@@ -1,9 +1,9 @@
 print("chai aur pyhton")
 
-def chai(n):
-    print(n)
+#def chai(n):
+ #   print(n)
 
-chai("lemon tea")
+#chai("lemon tea")
 
 chai_one = "masala tea"
 chai_two = "ginger tea"
